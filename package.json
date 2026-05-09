@@ -1,0 +1,31 @@
+{
+    "app_name": "IP-Trade",
+    "description": "a digital banking & trading simulator by IP-studio",
+    "dom_storage_quota": "3034",
+    "main": "standalone.html",
+    "name": "ip-trade",
+    "nodejs": true,
+    "version": "1.0.0",
+    "webkit": {
+        "plugin": true
+    },
+    "window": {
+        "always_on_top": true,
+        "as_desktop": true,
+        "exe_icon": "logo.png",
+        "frame": true,
+        "height": 1893,
+        "icon": "logo.png",
+        "id": "App",
+        "mac_icon": "logo.png",
+        "max_width": 768,
+        "min_height": 768,
+        "position": "center",
+        "resizable": true,
+        "show": true,
+        "show_in_taskbar": true,
+        "title": "App",
+        "visible": true,
+        "width": 1360
+    }
+}

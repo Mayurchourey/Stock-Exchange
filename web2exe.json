@@ -1,0 +1,16 @@
+{
+    "webexe_settings": {
+        "blacklist": "",
+        "custom_script": "",
+        "download_dir": "C:/Users/germo/AppData/Local/Web2Executable/Web2Executable/files/compressors",
+        "export_dir": "C:/Program Files/IP_Trade",
+        "force_download": false,
+        "linux-x64": false,
+        "nw_compression_level": 0,
+        "output_pattern": "",
+        "sdk_build": false,
+        "uncompressed_folder": false,
+        "whitelist": "",
+        "windows-x64": true
+    }
+}
